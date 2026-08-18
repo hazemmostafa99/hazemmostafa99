@@ -14,7 +14,7 @@ Frontend Developer | Full-Stack Development
 
 ### 👨‍💻 About Me
 
-I'm a **Frontend Developer with 3+ years of professional experience**, passionate about building scalable, maintainable, and user-focused web applications.
+I'm a **Frontend Developer with 2+ years of professional experience**, passionate about building scalable, maintainable, and user-focused web applications.
 
 *  Currently working as a **Frontend Developer**
 *  Specialized in **React.js, Next.js, TypeScript, and modern frontend architecture**
